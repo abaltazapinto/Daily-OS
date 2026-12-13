@@ -1,14 +1,19 @@
 import { StyleSheet } from "react-native";
+import { Text } from "myapps-ui/native";
 
-import { ThemedText } from "@/components/themed-text";
 import { ThemedView } from "@/components/themed-view";
 import { Spacing } from "@/presentation/theme/theme";
+import { useMyAppsUiTheme } from "@/presentation/theme/myapps-ui-theme";
 
 export function GreetingCard() {
+  const theme = useMyAppsUiTheme();
+
   return (
     <ThemedView type="backgroundElement" style={styles.container}>
-      <ThemedText type="title">Good morning, André.</ThemedText>
-      <ThemedText>Here&apos;s your day.</ThemedText>
+      <Text theme={theme} variant="title">
+        Good morning, André.
+      </Text>
+      <Text theme={theme}>Here&apos;s your day.</Text>
     </ThemedView>
   );
 }
