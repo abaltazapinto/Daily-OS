@@ -19,7 +19,7 @@
     "expo-symbols": "~57.0.1",
     "expo-system-ui": "~57.0.1",
     "expo-web-browser": "~57.0.2",
-    "myapps-ui": "file:../../../packages/myapps-ui",
+    "myapps-ui": "git+ssh://git@github.com/abaltazapinto/myapps-ui.git#v0.1.1",
     "openai": "^6.49.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
